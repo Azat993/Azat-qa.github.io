@@ -1,0 +1,10 @@
+.char {color:green;
+margin-left: 300px;
+font-family:geneva;
+font-size: 50px }
+h1 {color:red;}
+#contacts{colorcolor:red }
+
+.char:hover {
+	color:yellow;
+}
